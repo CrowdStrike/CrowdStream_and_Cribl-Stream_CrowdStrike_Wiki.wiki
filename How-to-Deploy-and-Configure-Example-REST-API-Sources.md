@@ -8,7 +8,8 @@
 
 -----------
 
-## Uploading the Sample Configuration
+## Uploading the Sample Configuration 
+
 
 ### Step 1: Navigate to the REST Source:
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Navigate%20to%20Collectors.png" width=50% height=50%>
@@ -35,6 +36,8 @@
 -----------
 
 ### Authentication Section 
+> [!NOTE] 
+> The 'Login (credentials secret)' authentication format is recommended and what is described in this section for the Authentication configuration of the collector but it is not required for this example to function.
 
 -----------
 #### Step 1: Locate and Expand the Authentication Section
@@ -48,13 +51,26 @@
 > 
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Configure%20Auth%20Section.png" width=50% height=50%>
 > 
-> **NOTE:** The 'Login (credentials secret)' authentication format is recommended for the Authentication configuration but it is not required for this example to function.
 
 #### Step 3: Create a Credential
 > Populate the required fields, it is highly recommended to also give the new secret a description and leverage the Tags field if possible/appropriate. Once this is completed select 'Save' to save the credentials.
 > 
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Configuring%20the%20Authentication%202.png" width=50% height=50%>
+-----------
 
 
+### REST Endpoint Configuration Section 
+
+-----------
+> There are multiple vendors that may have different API endpoint addresses or different base URLs for different geographic regions (such as CrowdStrike does). It's important to ensure that URLs used in the data collection process are properly configured to try an minimize any potential impact. Therefore the Discover URL and Collect URL should be validated prior to testing or implementing a REST collector.
+
+#### Validate the Discover URL
+> If there is a Discover step in the data collection process then it should be configured under the 'Discover' section of the Collector Setting. Expand this section to determine if a Discover URL has been configured. In the provided example there is a Discover URL that has been configured for CrowdStrike's US1 cloud.
+
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Discover%20URL%20Validation.png" width=50% height=50%>
+
+> In the event that the CrowdStrike instance was located in another CrowdStrike Cloud, the base URL for the discover URL should be changed. The base URL for a CrowdStrike instance can be located in the Falcon UI under Support and resources -> API clients and Keys:
+
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Falcon%20Base%20URL%20UI.png" width=50% height=50%>
 
 

@@ -9,11 +9,11 @@ This wiki is dedicated to providing resources that enable CrowdStrike customers 
 ----------------
 
 ## External Resource Links
-[Cribl CrowdStream Blog](https://cribl.io/blog/crowdstrike-crowdstream-powered-by-cribl/)  <br/>
-[CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/)  <br/>
-[Cribl Stream Documentation](https://docs.cribl.io/stream/) <br/>
-
-
+[Cribl - Deploying CrowdStream] (https://docs.cribl.io/stream/deploy-crowdstream/) <br>
+[Cribl CrowdStream Blog](https://cribl.io/blog/crowdstrike-crowdstream-powered-by-cribl/)  <br>
+[Cribl and LogScale Solution Brief - Cribl](https://cribl.io/resources/cribl-and-crowdstrike-falcon-logscale/) <br>
+[CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/)  <br>
+[Cribl Stream Documentation](https://docs.cribl.io/stream/) <br>
 
 
 

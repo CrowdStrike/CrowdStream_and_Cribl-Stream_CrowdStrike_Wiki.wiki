@@ -10,7 +10,9 @@ This wiki is dedicated to providing resources that enable CrowdStrike customers 
 
 ## Resources
 [Cribl CrowdStream Blog](https://cribl.io/blog/crowdstrike-crowdstream-powered-by-cribl/)  <br/>
-[CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/)
+[CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/)  <br/>
+[Cribl Stream Documentation](https://docs.cribl.io/stream/) <br/>
+
 
 
 

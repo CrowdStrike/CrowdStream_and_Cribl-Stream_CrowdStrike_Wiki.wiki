@@ -64,13 +64,27 @@
 -----------
 > There are multiple vendors that may have different API endpoint addresses or different base URLs for different geographic regions (such as CrowdStrike does). It's important to ensure that URLs used in the data collection process are properly configured to try an minimize any potential impact. Therefore the Discover URL and Collect URL should be validated prior to testing or implementing a REST collector.
 
-#### Validate the Discover URL
-> If there is a Discover step in the data collection process then it should be configured under the 'Discover' section of the Collector Setting. Expand this section to determine if a Discover URL has been configured. In the provided example there is a Discover URL that has been configured for CrowdStrike's US1 cloud.
-
+#### Validating the Discover URL
+> If there is a Discover phase in the data collection process then it should be a URL configured under the 'Discover' section of the Collector Setting. Expand this section to determine if a Discover URL has been configured. In the provided example there is a Discover URL that has been configured and it's for CrowdStrike's US1 cloud.
+>
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Discover%20URL%20Validation.png" width=50% height=50%>
 
-> In the event that the CrowdStrike instance was located in another CrowdStrike Cloud, the base URL for the discover URL should be changed. The base URL for a CrowdStrike instance can be located in the Falcon UI under Support and resources -> API clients and Keys:
+> In the event that the CrowdStrike instance was located in another CrowdStrike Cloud, the base URL for the Discover URL should be changed. The base URL for a CrowdStrike instance can be located in the Falcon UI under Support and resources -> API clients and Keys:
+>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Falcon%20Base%20URL%20UI.png" width=30% height=30%>
 
-> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Falcon%20Base%20URL%20UI.png" width=50% height=50%>
+#### Validating the Collect URL
+> In the Collect phase of the data collection process there is a URL configured under the 'Collect' section of the Collector Setting. Expand this section to determine if a Collect URL has been configured. In the provided example there is a Collect URL that has been configured and it's for CrowdStrike's US1 cloud. 
 
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Collect%20URL%20validation.png" width=50% height=50%>
+>
+> In the event that the CrowdStrike instance was located in another CrowdStrike Cloud, the base URL for the Collect URL should be changed. The base URL for a CrowdStrike instance can be located in the Falcon UI under Support and resources -> API clients and Keys:
+>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Falcon%20Base%20URL%20UI.png" width=30% height=30%>
 
+#### Event Breakers
+> In some instances the API data may require a configuration to break the response into the correctionsections, this is called an 'Event Breaker'. Configuring an Event Breaker is done within the 'Result Settings' -> 'Event Breaker' section of the REST Collector configuration. 
+>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event%20Breaker%20Setting.png" width=50% height=50%>
+>
+> In this example a default Cribl Event Breaker is being used. In the event that a configuration needs a customer Event Breaker, it will most likely be located is this folder: [Custom Event Breakers](https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/tree/main/Event_Breakers#:~:text=t-,Event_Breakers,-CrowdStrike_Vulnerability_Manager_Event_Breaker)

@@ -28,8 +28,13 @@
 
 ### Time Filtering
 > The first step in creating a time filter is to identify the timestamp field in the data that will be used. In multiple CrowdStrike APIs there's a timestamp that reflects when the last time the data was updated. Often this field value is initially set to the creation timestamp and changed when certain action(s) are taken against the data. These types of fields are the recommended fields types to leverage when creating time filters.
-> One of the most effective and efficient ways to create the field value for a time filter is to leverage JavaScript expressions to craft the value instead of putting in a 'hard coded' value. While developing the sample REST Collector Source configuration there were 2 expressions that were typically used.
-> 1. `${(new Date(`${earliest}`*1000).toISOString())}` : This expression leverages the 'earliest' value configured in either a manual search or a scheduled search and converts it to an ISO formatted string. 
+> One of the most effective and efficient ways to create the field value for a time filter is to leverage JavaScript expressions to craft the value instead of putting in a 'hard coded' value. While developing the sample REST Collector Source configuration there were 2 expressions that were typically used. <br>
+<br> 
+
+> The first expression leverages the 'earliest' value configured in either a manual search or a scheduled search and converts it to an ISO formatted string.
+> ```js
+> ${(new Date(`${earliest}`*1000).toISOString())}
+> ```
 
 
 ### Limit Filtering

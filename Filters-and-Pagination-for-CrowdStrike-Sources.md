@@ -17,7 +17,7 @@
 >*   The Max Pages attribute is set to 500 (this can be configured as desired)
 >*   The Last page expression is a javascript expression that is used to determine the last page and when pagination is complete
 >
-> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/Pagination%20Configuration%20p2.png" width=50%, height=50%>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/Pagination%20Configuration%20p2.png" width=50%, height=50%> 
 >
 > The source configuration that leverages this example can be found [here](Sources/Vulnerability_Management_REST/CrowdStrike_Vulnerability_Management_Combined.json)
 ----------------

@@ -10,7 +10,7 @@
 > Pagination is currently only supported in Stream's Collection phase of data collection. Typically CrowdStrike combined API endpoint can be supported by this since it's a since API call and the pagination data will be done in the next API call. However there are a large number of CrowdStrike APIs where the pagination takes place in Stream's Discover phase of data collection, for those APIs pagination is not currently possible and the best way to overcome this is to leverage filtering and scheduling together so that the available data can be collected in a single call.
 >
 >The following is an example of a configuration to CrowdStrike's combined Exposure Management Vulnerabilities API endpoint. 
->*   The Collect URL is a combined endpoint and does not use a Discover process
+>*   The Collect URL is a combined endpoint and does not use a Discover configuration in its collection process
 >*   The Collect parameters include an 'after' field name and a reference to the value
 >*   The Pagination configuration shows that the pagination information will be a Response Body Attribute
 >*   The Response attribute indicates the specific field that contains the pagination information

@@ -25,16 +25,30 @@
 ## Using Filters with CrowdStrike Sources
 ----------------
 > The use of filters is a key configuration when working with CrowdStrike APIs. Leveraging refied filters in a Discover configuration can help compensate for the lack of pagination support, specifically when using time and limit filtering. Setting the limit filter to the highest number allowed and using filtering to target a time window that (most likely) won't exceed that limit prevents the need for paginating. In addition, coupling it with scheduling means that all the available data should be collected efficiently and consistently.
-
 ### Time Filtering
 > The first step in creating a time filter is to identify the timestamp field in the data that will be used. In multiple CrowdStrike APIs there's a timestamp that reflects when the last time the data was updated. Often this field value is initially set to the creation timestamp and changed when certain action(s) are taken against the data. These types of fields are the recommended fields types to leverage when creating time filters.
 > One of the most effective and efficient ways to create the field value for a time filter is to leverage JavaScript expressions to craft the value instead of putting in a 'hard coded' value. While developing the sample REST Collector Source configuration there were 2 expressions that were typically used. <br>
-<br> 
 
+#### Earliest Value
 > The first expression leverages the 'earliest' value configured in either a manual search or a scheduled search and converts it to an ISO formatted string.
 > ```js
 > ${(new Date(`${earliest}`*1000).toISOString())}
 > ```
+> This field is present in the following locations: <br>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/earliest_locations.png" height=70%, width=70%>
+
+#### Date.now() JavaScript Function
+> The second expression leverages the 'Date.now()' JavaScript function and can easily be configured to reduce the time by a matter of hours, minutes or seconds. 
+> ```js
+> ${new Date((Date.now() - 3 * 60 * 60 *1000)).toISOString()}
+> ```
+> In this example the time is being reduced by 3 hours. 
+> The following are additional example of this syntax that reduce the time for 23 hours, minutes and seconds: <br>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/date_now_func.png" height=50%, width=50%>
+> <br>
+
+> [!TIP]
+> Ensure to properly close the functions in back ticks when necessary.
 
 
 ### Limit Filtering

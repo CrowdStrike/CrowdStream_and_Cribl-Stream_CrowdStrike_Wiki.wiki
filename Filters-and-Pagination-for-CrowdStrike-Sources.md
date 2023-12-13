@@ -26,18 +26,25 @@
 ----------------
 > The use of filters is a key configuration when working with CrowdStrike APIs. Leveraging refied filters in a Discover configuration can help compensate for the lack of pagination support, specifically when using time and limit filtering. Setting the limit filter to the highest number allowed and using filtering to target a time window that (most likely) won't exceed that limit prevents the need for paginating. In addition, coupling it with scheduling means that all the available data should be collected efficiently and consistently.
 ### Time Filtering
-> The first step in creating a time filter is to identify the timestamp field in the data that will be used. In multiple CrowdStrike APIs there's a timestamp that reflects when the last time the data was updated. Often this field value is initially set to the creation timestamp and changed when certain action(s) are taken against the data. These types of fields are the recommended fields types to leverage when creating time filters.
-> One of the most effective and efficient ways to create the field value for a time filter is to leverage JavaScript expressions to craft the value instead of putting in a 'hard coded' value. While developing the sample REST Collector Source configuration there were 2 expressions that were typically used. <br>
+> The first step in creating a time filter is to identify the timestamp field in the data that will be used. In multiple CrowdStrike APIs there's a timestamp field that reflects when the last time the data was updated. Often this updated timestamp field value is initially set to the same timestamp value as a created timestamp field and changed when certain action(s) are taken against the data. These updated timestamp fields are the recommended/preferred fields types to leverage when creating time filters.
+> One of the most effective and efficient ways to create the field value for a time filter is to leverage JavaScript expressions to craft the value instead of putting in a 'hard coded' value. These JavaScript expressions can be used to create timestamp values in epoch time or convert the timestamp to an ISO format. CrowdStrike APIs often have updated timestamp values in ISO format and that will be what is shown here, though these examples could easily be modified to produce an epoch timestamp if needed. While developing the sample REST Collector Source configuration there were 2 expressions that were typically used. <br>
 
-#### Earliest Value
+#### Time Filtering: Earliest Value Conversion
 > The first expression leverages the 'earliest' value configured in either a manual search or a scheduled search and converts it to an ISO formatted string.
 > ```js
 > ${(new Date(`${earliest}`*1000).toISOString())}
 > ```
-> This field is present in the following locations: <br>
+> The 'earliest' field value should be configured the relative syntax (ie -1h, -15m) in the following locations: <br>
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/earliest_locations.png" height=70%, width=70%>
 
-#### Date.now() JavaScript Function
+> [!TIP]
+> For more information about the relative time syntax please refer to the Cribl Stream documentation: [Relative Time Syntax](https://docs.cribl.io/stream/collectors-schedule-run/#time-range)
+
+> Here is an example of the earliest value conversion being used as a filter in a Discover configuration for a CrowdStrike Falcon Incident event REST Collector: <br>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/earliest_ui_example.png" height=50%, width=50%> <br>
+> In this example the filter is being used to collected incidents who's 'end' filed value is greater than the converted 'earliest' value. If this REST collector is configured with a schedule and the 'earliest' value is -1h (1 hour) and the schedule runs the query every hour, as long as the return does not exceed the 499 limit and there's not API throttling issues, all the incident data should be retrieved. 
+
+#### Time Filtering: Date.now() JavaScript Function
 > The second expression leverages the 'Date.now()' JavaScript function and can easily be configured to reduce the time by a matter of hours, minutes or seconds. 
 > ```js
 > ${new Date((Date.now() - 3 * 60 * 60 *1000)).toISOString()}

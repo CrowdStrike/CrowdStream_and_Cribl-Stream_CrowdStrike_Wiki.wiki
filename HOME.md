@@ -20,10 +20,12 @@ This wiki is dedicated to providing resources that enable CrowdStrike customers 
 | Documentation | Blogs | Data Sheets |
 | :---: | :---: | :---:|
 | [Cribl - Deploying CrowdStream](https://docs.cribl.io/stream/deploy-crowdstream/) | [Cribl CrowdStream Blog](https://cribl.io/blog/crowdstrike-crowdstream-powered-by-cribl/) | [Cribl - Cribl and LogScale Solution Brief](https://cribl.io/resources/cribl-and-crowdstrike-falcon-logscale/) |
-| [Cribl Stream Documentation](https://docs.cribl.io/stream/) |   | [CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/) |
-| [Cribl REST Collectors](https://docs.cribl.io/stream/usecase-rest/) |   |   |
-| [Transform Security Operations with CrowdStrike and Cribl](https://cribl.io/crowdstrike-and-cribl-stream/) |   |   |
+| [Cribl Stream Documentation](https://docs.cribl.io/stream/) |  [Empowering Security Engineers With the Cribl Pack for CrowdStrike](https://cribl.io/blog/cribl-pack-for-crowdstrike/)   | [CrowdStrike CrowdStream Data Sheet](https://www.crowdstrike.com/resources/data-sheets/crowdstream/) |
+| [Cribl REST Collectors](https://docs.cribl.io/stream/usecase-rest/) | [Future-Proof Your Observability Strategy With CrowdStrike and Cribl](https://cribl.io/blog/future-proof-your-observability-strategy-with-crowdstrike-and-cribl/)  |   |
+| [Transform Security Operations with CrowdStrike and Cribl](https://cribl.io/crowdstrike-and-cribl-stream/) | [(Crowd)Strike While the Data Is Hot: Getting Started with CrowdStream, Powered by Cribl](https://cribl.io/blog/crowdstrike-while-the-data-is-hot-getting-started-with-crowdstream-powered-by-cribl/)  |   |
+| [Cribl Edge and CrowdStrike SIEM Connector Configuration Guide v1.4](https://www.crowdstrike.com/resources/guides/cribl-edge-and-crowdstrike-siem-connector-configuration-guide-v1-4/) | [Getting Up and Running Fast on LogScale, by CrowdStrike](https://cribl.io/blog/the-bird-is-the-word-getting-up-and-running-fast-on-logscale-by-crowdstrike/) |  |
 
+## Reddit Links
 [![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike) <br>
 [![Cribl Subreddit](https://img.shields.io/badge/-r%2Fcribl-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcribl)](https://www.reddit.com/r/cribl/)
 

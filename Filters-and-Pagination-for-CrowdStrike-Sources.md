@@ -54,6 +54,13 @@
 > <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/date_now_func.png" height=50%, width=50%>
 > <br>
 
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/date_now_func.png" height=50%, width=50%>
+> <br>
+
+<a href="https://raw.githubusercontent.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/date_now_func.png" target="_blank">
+<img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/date_now_func.png" />
+</a>
+
 > [!TIP]
 > Ensure to properly close the functions in back ticks when necessary.
 

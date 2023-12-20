@@ -58,7 +58,15 @@
 > Ensure to properly close the functions in back ticks when necessary.
 
 
-### Limit Filtering
-> Limit filters, when collecting data from CrowdStrike APIs, is especially important when the pagination is not possible.  
+### Limit Parameter Configurations
+> Limit parameter configurations, when collecting data from CrowdStrike APIs, are especially important when the pagination is not possible. In order to get the most value from the API call, it's critical to ensure that the limit parameter is set to greatest value it can be. CrowdStrike API maximum limits vary depending on the API collection being queries, so it's important to consult the published documentation in the Falcon UI. In most cases, if a limit configuration is not included, the default tends to be 100.    <br>
+>
+> In the example above there was a 'limit' parameter listed in the 'Discover parameters' configuration and it was set to 10000. <br>
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Pagination_Filtering/Limit_filter_discover.png" height=70%, width=70%> <br>
+> 
+> 
+
+## Combining Time Filtering and the Limit Parameter 
+> The time filtering and limit parameter configuration can be combined to collect data sets that don't require pagination support. The way this is accomplished is by maximizing the limit parameter to provide the largest number of responses while at the same time using time filtering to target a time window that will return a number of events that does not exceed that maximum limit. 
 
 ----------------

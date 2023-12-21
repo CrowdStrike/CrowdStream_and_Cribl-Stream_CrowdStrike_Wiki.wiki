@@ -10,4 +10,9 @@ ___________
 ## Uploading the Sample Event Breaker
 
 ### Step 1: Navigate to the Event Breaker Rules: <br>
-<img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event_Breakers/Event_Breakers1.png" width=60% height=60%> 
+><img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event_Breakers/Event_Breakers1.png" width=60% height=60%> 
+
+### Step 2: Add a new Event Breaker Ruleset:
+> Locate and click 'Add Rulset' in the top right corner. <br>
+><img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event_Breakers/EB_NewRuleSet.png" width=60% height=60%> 
+>

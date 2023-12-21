@@ -1,2 +1,2 @@
-<p align="center"><img src="https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo-footer.png"><BR/><img width="350px" src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/assets/74007258/86de5cf6-0a45-488e-b5c1-49eab5397564"></P>
-<h3><P align="center"><B>WE STOP BREACHES</B></P></h3>
+<p align="center"><img width='350' height='68' src="https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo-footer.png"><BR/><img width="350px" src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/assets/74007258/86de5cf6-0a45-488e-b5c1-49eab5397564"></P>
+<P align="center"><B>WE STOP BREACHES</B></P>

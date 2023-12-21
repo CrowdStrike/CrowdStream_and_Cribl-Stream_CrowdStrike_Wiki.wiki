@@ -1,1 +1,1 @@
-<p align='center'><img src='https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo-footer.png'></p>
+<p align='center'><img width='350' height='68' src='https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo-footer.png'></p>

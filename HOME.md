@@ -11,6 +11,8 @@ This wiki is dedicated to providing resources that enable CrowdStrike customers 
 | ------------- | ------------- |
 | [Data Sources JSON Configs](https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/tree/main/Sources) | Sample JSON configurations for Sources that can be imported into CrowdStream or Cribl Stream and modified to collect data from different data sources. |
 | [Event Breakers JSON Configs](https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/tree/main/Event_Breakers) |  Sample JSON configurations to use with Source configuration to properly break event data into individual events. |
+| [How to Deploy and Configure Example REST API Sources](https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/wiki/How-to-Deploy-and-Configure-Example-REST-API-Sources) | Documentation on how to deploy and configured the example REST API Source configurations in this Wiki 
+| [How to Deploy Event Breakers](https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/wiki/How-to-Deploy-Event-Breakers) | Documentation on how to deploy the Event Breaker Ruleset configurations in this Wiki
 
 
 ----------------

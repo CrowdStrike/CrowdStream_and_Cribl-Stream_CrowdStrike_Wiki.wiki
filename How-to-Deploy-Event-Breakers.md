@@ -39,5 +39,5 @@ ___________
 
 ### Step 5: Commit & Deploy:
 > The final step is to commit and deploy the Event Breaker Ruleset so that it can be leveraged. In the top right corner, select 'Commit & Deploy'. A popup window will appear, review the changes to ensure they are all acceptable and then select 'Commit and Deploy' in the bottom right corner of the window. <br>
-> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event_Breakers/Commit%26Deploy.png" height=60% width=60% > <br>   
+> <img src="https://github.com/CrowdStrike/CrowdStream_and_Cribl-Stream_CrowdStrike_Wiki/blob/main/Visuals/Event_Breakers/Commit%26Deploy.png" height=30% width=30% > <br>   
 > 
